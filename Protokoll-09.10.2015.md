@@ -22,31 +22,26 @@ Stichpunkte
 * Welche Texte sind redundant, was fehlt? 
 * Welche Punkte sollen hervorgehoben werden? 
 * Jeder arbeitet sich in die Seite ein:
- *Texte lesen
- *Navigation analysieren und verstehen
- *Sich Gedanken machen wie die Texte logisch zusammenhängen
- *Jeder erstellt seine eigene Struktur
+ * Texte lesen
+ * Navigation analysieren und verstehen
+ * Sich Gedanken machen wie die Texte logisch zusammenhängen
+ * Jeder erstellt seine eigene Struktur
 
-Marktbegeleiteranalyse —> in Unserem Fall : 
-Vereine, 
-Hochschulen 
-Universitäten 
-Auflisten und Analysieren(nur kurz) was uns an den Seiten gefällt
-Beim Jugendorchester selbst nachfragen was die evtl haben wollen. 
-Was evtl. noch fehlt. 
-Freddy ist das Jugendorchester: 
-Freddy wird sich darum kümmern um Anregungen zu bekommen
+* Marktbegeleiteranalyse —> in Unserem Fall : 
+ * Vereine, 
+ * Hochschulen 
+ * Universitäten 
+ * Auflisten und Analysieren(nur kurz) was uns an den Seiten gefällt
+* Beim Jugendorchester selbst nachfragen was die evtl haben wollen. 
+ * Was evtl. noch fehlt. 
+* Freddy ist das Jugendorchester: 
+* Freddy wird sich darum kümmern um Anregungen zu bekommen Rechtevergabe ? —> Wer darf was im CMS? 
 
-Rechtevergabe ? —> Wer darf was im CMS? 
-
-
-Weitere Infos: 
+* Weitere Infos: 
 
 Buch:
-Web Konzeption - Jens Jacobsen(Projektvorgehensweiße)
-Liegt im Ordner “Projekt - Zubehör”
-
-
+* Web Konzeption - Jens Jacobsen(Projektvorgehensweiße)
+* Liegt im Ordner “Projekt - Zubehör”
 
 Aufgaben
 --------
@@ -56,4 +51,4 @@ Aufgaben
 
 Termine
 -------
-* Nächstes Treffen: Di. 03.11.2015 09:30
+* Nächstes Treffen: Do. 15.10.2015 10:00
