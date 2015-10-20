@@ -6,10 +6,10 @@ Teilnehmer
 ----------
 * Freddy
 * Brain
-* Alex
 
 Verhindert
 ----------
+* Alex
 * Thomas
 
 Stichpunkte
@@ -25,8 +25,16 @@ Stichpunkte
 * Feature: Kalender - muss gepflegt werden
 * 1. einfach nur implementieren
 * 2. downloadable function
-*TODO: Marktbegleiteranalyse - welche Ähnlichen Seiten gibt es, welche Sind gut? Welche nicht? 
+* TODO: Marktbegleiteranalyse - welche Ähnlichen Seiten gibt es, welche Sind gut? Welche nicht? 
 * http://www.berliner-philharmoniker.de/en/?utm_source=www.digitalconcerthall.com&utm_medium=website&utm_campaign=brandbar 
+
+* Vorgehen:
+* Wireframe - jeder erstellt 1-2 komplett UNTERSCHIEDLICHE LandingPage Muster. 
+* Zuerst die Desktop Version ( vermutliche größte Zielgruppe )
+* Tablet & Mobile danach
+* Schriften aussuchen - Webfonts - Gemeinsam 
+* Wiedererkennungsmerkmal : Soundwiedergabe am Anfang. Soll die in der neuen Seite vorkommen? 
+
 
 
 
