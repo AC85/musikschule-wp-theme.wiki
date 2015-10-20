@@ -42,7 +42,8 @@ Aufgaben
 --------
 | Bearbeiter | Bis Datum | Beschreibung |
 | ---------- | --------- | ------------ |
-| Alex | 22.10.2015 | <Erstellung von Git mit Wordpress> |
+| Alex | 22.10.2015 | Erstellung von Git mit Wordpress|
+
 
 Termine
 -------
