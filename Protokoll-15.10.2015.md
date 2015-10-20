@@ -4,22 +4,27 @@ Do. 15.10.2015 10:00 - 13:00 Fachschaft
 
 Teilnehmer
 ----------
-* 
+* Freddy 
+* Brian
+* Alex
 
 Verhindert
 ----------
-* 
+* Thomas
 
 Stichpunkte
 -----------
-* 
+* Shop & interner Bereich wird entfernt
+* Idee einer interaktiven History-Onepage mit Parallax Scrolling
+* bei Wordpress:“ Visual Composer”möglicher Einsatz
+
 
 
 Aufgaben
 --------
 | Bearbeiter | Bis Datum | Beschreibung |
 | ---------- | --------- | ------------ |
-| <NAME> | 00.00.0000 | <TEXT> |
+| Alex| 22.10.2015 | Erstellung von Git |
 
 Termine
 -------
