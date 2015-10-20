@@ -1,5 +1,5 @@
 * [Protokoll vom 09.10.2015](Protokoll-vom-09.10.2015)
-* [Protokoll vom 12.10.2015](Protokoll-vom-12.10.2015)
+* [Protokoll vom 12.11.2015](Protokoll-vom-12.10.2015)
 * [Protokoll vom 15.10.2015](Protokoll-vom-15.10.2015)
 * [Protokoll vom 16.10.2015](Protokoll-vom-16.10.2015)
 * [Protokoll vom 23.10.2015](Protokoll-vom-23.10.2015)
