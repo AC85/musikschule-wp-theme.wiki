@@ -1,6 +1,6 @@
-Protokoll 2015/10/13
+Protokoll 2015/10/16
 ====================
-Di. 27.10.2015 15:30 - 17:00 HSD Raum H1.2a
+Do. 16.10.2015 10:00 - 13:00 Fachschaft
 
 Teilnehmer
 ----------
