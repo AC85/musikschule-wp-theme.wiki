@@ -15,14 +15,16 @@ Verhindert
 
 Stichpunkte
 -----------
-* 
+* Diskussion über andere Musikschulen (alle)
+*
 
 
 Aufgaben
 --------
 | Bearbeiter | Bis Datum | Beschreibung |
 | ---------- | --------- | ------------ |
-| <NAME> | 00.00.0000 | <TEXT> |
+| Freddi | 05.11.2015 | Besorgt Bilder von der Musikschule |
+
 
 Termine
 -------
