@@ -20,7 +20,6 @@ Stichpunkte
 * Installation von Github (alle)
 * Installation von Wordpress (Brian)
 * Erklärung vom Wiki (Alex)
-* 
 
 Aufgaben
 --------
