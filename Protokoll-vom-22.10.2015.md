@@ -26,6 +26,8 @@ Aufgaben
 | Bearbeiter | Bis Datum | Beschreibung |
 | ---------- | --------- | ------------ |
 | Freddi | 05.11.2015 | Besorgt Bilder von der Musikschule |
+| Brian  | 29.10.2015 | PSD Erstellung von der Startseite |
+| Thomas | 29.10.2015 | PSD Erstellung von der Startseite |
 
 
 Termine
