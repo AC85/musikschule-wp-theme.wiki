@@ -19,6 +19,8 @@ Stichpunkte
 * Erstellung von Layouts (alle)
 * Installation von Github (alle)
 * Installation von Wordpress (Brian)
+* Diskussion von  Startseite Layout (alle)
+ * Termine ? 
 * Erklärung vom Wiki (Alex)
 
 Aufgaben
