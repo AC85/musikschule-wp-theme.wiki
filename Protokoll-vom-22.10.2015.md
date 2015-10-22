@@ -16,8 +16,11 @@ Verhindert
 Stichpunkte
 -----------
 * Diskussion über andere Musikschulen (alle)
-*
-
+* Erstellung von Layouts (alle)
+* Installation von Github (alle)
+* Installation von Wordpress (Brian)
+* Erklärung vom Wiki (Alex)
+* 
 
 Aufgaben
 --------
