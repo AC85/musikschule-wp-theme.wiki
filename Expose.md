@@ -69,7 +69,7 @@ Gruppenbesprechung: Donnerstags, um 10:00 Uhr
  * Alex Christoph
  * Backend
  * Frederik Berner 
-* Brian Stark
-* Projektmanagement:
-* Frederik Berner
+ * Brian Stark
+ * Projektmanagement:
+ * Frederik Berner
 
