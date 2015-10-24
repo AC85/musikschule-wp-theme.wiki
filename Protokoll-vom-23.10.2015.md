@@ -5,14 +5,14 @@ Di. 27.10.2015 15:30 - 17:00 HSD Raum H1.2a
 Teilnehmer
 ----------
 
-*Brian
-*Thomas
-*Prof. Schwab Trapp
+-Brian
+-Thomas
+-Prof. Schwab Trapp
 
 Verhindert
 ----------
-*Alex
-*Freddy
+-Alex
+-Freddy
 
 Stichpunkte
 -----------
