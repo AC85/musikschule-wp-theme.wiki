@@ -16,7 +16,8 @@ Verhindert
 Stichpunkte
 -----------
 * Besprechung der Photoshop Ergebnisse (alle)
-* 
+* Entwicklung der nächsten Seiten (alle) 
+ * Skizzen Erstellung der nächsten Seiten. 
 
 
 Aufgaben
