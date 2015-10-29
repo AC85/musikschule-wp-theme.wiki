@@ -1,10 +1,13 @@
 Protokoll 2015/10/29
 ====================
-Do. 29.10.2015 09:00 - 13:00 Fachschaft
+Do. 29.10.2015 09:00 - 13:00 Lernraum
 
 Teilnehmer
 ----------
-* 
+* Alex
+* Freddy
+* Thomas
+* Brian
 
 Verhindert
 ----------
@@ -12,6 +15,7 @@ Verhindert
 
 Stichpunkte
 -----------
+* Besprechung der Photoshop Ergebnisse (alle)
 * 
 
 
@@ -23,4 +27,4 @@ Aufgaben
 
 Termine
 -------
-* Nächstes Treffen: Do. 05.11.2015 09:00
+* Nächstes Treffen: Fr. 30.10.2015 09:00
