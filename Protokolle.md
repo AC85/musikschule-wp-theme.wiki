@@ -5,3 +5,6 @@
 * [Protokoll vom 22.10.2015](Protokoll-vom-22.10.2015)
 * [Protokoll vom 23.10.2015](Protokoll-vom-23.10.2015)
 * [Protokoll vom 29.10.2015](Protokoll-vom-29.10.2015)
+* [Protokoll vom 30.10.2015](Protokoll-vom-30.10.2015)
+* [Protokoll vom 05.11.2015](Protokoll-vom-05.11.2015)
+* [Protokoll vom 06.11.2015](Protokoll-vom-06.11.2015)
