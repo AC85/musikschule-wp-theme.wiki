@@ -24,8 +24,9 @@ Aufgaben
 --------
 | Bearbeiter | Bis Datum | Beschreibung |
 | ---------- | --------- | ------------ |
-| <NAME> | 00.00.0000 | <TEXT> |
+| Brian | 05.11.2015 | PSD der Wireframes |
+| Thomas | 05.11.2015 | PSD der Wireframes |
 
 Termine
 -------
-* Nächstes Treffen: Fr. 30.10.2015 09:00
+* Nächstes Treffen: Fr. 30.10.2015 13:00
