@@ -17,6 +17,7 @@ Stichpunkte
 -----------
 * Analyse der Fotos (alle)
 * Besprechung der Mockups
+ * Festlegung der Layouts
 
 
 Aufgaben
