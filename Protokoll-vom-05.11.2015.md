@@ -24,7 +24,9 @@ Aufgaben
 --------
 | Bearbeiter | Bis Datum | Beschreibung |
 | ---------- | --------- | ------------ |
-| <NAME> | 00.00.0000 | <TEXT> |
+| Brian | 12.11.2015 | Erstellung in Wordpress der Startseite |
+| Freddy | 12.11.2015 | Bearbeitung der Fotos |
+| Alex | 12.11.2015 | Bearbeitung der Dokumentation |
 
 Termine
 -------
