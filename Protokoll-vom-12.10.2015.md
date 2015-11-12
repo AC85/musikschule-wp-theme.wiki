@@ -16,7 +16,11 @@ Verhindert
 Stichpunkte
 -----------
 * Vorstellung der Startseite (Brian)
+ * Footer
+ * Grundgerüst
 * Planung der Weiterentwicklung der Seite (alle)
+* Idee Einbindung des Newsletters
+* Analyse des dynamischen Contents
 
 
 
@@ -26,7 +30,7 @@ Aufgaben
 | ---------- | --------- | ------------ |
 | Brian | 19.11.2015 | Weitere Struktur der Templates / Struktur der DB |
 | Freddy | 19.11.2015 | Analyse der Verknüpfung des dynamischen Contents |
-| Alex | 19.11.2015 | .............................. |
+| Alex | 19.11.2015 | Entwicklung der Seite "Aktuelles" |
 | Thomas | 19.11.2015 | Entwicklung des Footers |
 
 Termine
