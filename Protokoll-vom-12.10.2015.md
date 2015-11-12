@@ -16,7 +16,7 @@ Verhindert
 Stichpunkte
 -----------
 * Vorstellung der Startseite (Brian)
-* Planung der Weiterentwicklung der Seite
+* Planung der Weiterentwicklung der Seite (alle)
 
 
 
@@ -27,6 +27,7 @@ Aufgaben
 | Brian | 19.11.2015 | .................. |
 | Freddy | 19.11.2015 | ........................... |
 | Alex | 19.11.2015 | .............................. |
+| Thomas | 19.11.2015 | Entwicklung des Footers |
 
 Termine
 -------
