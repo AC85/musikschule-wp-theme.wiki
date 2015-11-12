@@ -7,5 +7,6 @@
 * [Protokoll vom 30.10.2015](Protokoll-vom-30.10.2015)
 * [Protokoll vom 05.11.2015](Protokoll-vom-05.11.2015)
 * [Protokoll vom 12.11.2015](Protokoll-vom-12.10.2015)
+* [Protokoll vom 13.11.2015](Protokoll-vom-13.10.2015)
 * [Protokoll vom 18.11.2015](Protokoll-vom-18.11.2015)
 * [Protokoll vom 19.11.2015](Protokoll-vom-19.10.2015)
