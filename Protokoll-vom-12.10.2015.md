@@ -24,8 +24,8 @@ Aufgaben
 --------
 | Bearbeiter | Bis Datum | Beschreibung |
 | ---------- | --------- | ------------ |
-| Brian | 19.11.2015 | .................. |
-| Freddy | 19.11.2015 | ........................... |
+| Brian | 19.11.2015 | Weitere Struktur der Templates / Struktur der DB |
+| Freddy | 19.11.2015 | Analyse der Verknüpfung des dynamischen Contents |
 | Alex | 19.11.2015 | .............................. |
 | Thomas | 19.11.2015 | Entwicklung des Footers |
 
