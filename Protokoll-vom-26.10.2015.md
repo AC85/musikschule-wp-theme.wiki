@@ -6,12 +6,11 @@ Teilnehmer
 ----------
 * Freddy
 * Brian
-* Thomas
 * Alex
 
 Verhindert
 ----------
-* 
+* Thomas
 
 Stichpunkte
 -----------
