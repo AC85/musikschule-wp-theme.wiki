@@ -10,3 +10,5 @@
 * [Protokoll vom 13.11.2015](Protokoll-vom-13.10.2015)
 * [Protokoll vom 18.11.2015](Protokoll-vom-18.11.2015)
 * [Protokoll vom 19.11.2015](Protokoll-vom-19.10.2015)
+* [Protokoll vom 26.11.2015](Protokoll-vom-26.10.2015)
+* [Protokoll vom 27.11.2015](Protokoll-vom-27.10.2015)
