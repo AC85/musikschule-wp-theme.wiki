@@ -5,8 +5,9 @@ Do. 26.11.2015 10:00 - 13:00 Lernraum
 Teilnehmer
 ----------
 * Freddy
-* Brian
 * Alex
+* Brian
+
 
 Verhindert
 ----------
@@ -27,11 +28,11 @@ Aufgaben
 --------
 | Bearbeiter | Bis Datum | Beschreibung |
 | ---------- | --------- | ------------ |
-| Brian | 19.11.2015 | Weitere Struktur der Templates / Struktur der DB |
-| Freddy | 19.11.2015 | Analyse der Verknüpfung des dynamischen Contents |
-| Alex | 19.11.2015 | Entwicklung der Seite "Aktuelles" |
-| Thomas | 19.11.2015 | Entwicklung des Footers |
+| Brian | 03.12.2015 | Dynamischer Content / Felder erstellen / Personen Datenbank |
+| Freddy | 03.12.2015 | Bilder/ Navigationsleite|
+| Alex | 03.12.2015 | Musikschule erstellen |
+| Thomas | 03.12.2015 | Entwicklung des Footers |
 
 Termine
 -------
-* Nächstes Treffen: Fr. 27.11.2015 09:00
+* Nächstes Treffen: Fr. 27.11.2015 12:00
