@@ -20,7 +20,7 @@ Stichpunkte
  * Grundgerüst
 * Vorstellung der Seite Aktuelles (Alex)
 * Analyse des dynamischen Contents
-* Aufgabe Verteilung 
+* Aufgabe Verteilung (alle)
 
 
 
