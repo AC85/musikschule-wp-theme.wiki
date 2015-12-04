@@ -1,5 +1,7 @@
 Protokoll - Projekt Websiterlaunch Jugendorchester Havixbeck e.V.
-Fredderik Berner 
+Anwesend:Frederik Berner 
+Verhindert: Alex, Brian, Thomas
+
 04.12.2015
 
 Gesamte Seite: 
