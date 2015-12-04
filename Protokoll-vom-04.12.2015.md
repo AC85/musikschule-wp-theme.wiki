@@ -1,4 +1,5 @@
 Protokoll - Projekt Websiterlaunch Jugendorchester Havixbeck e.V.
+
 Anwesend:Frederik Berner 
 Verhindert: Alex, Brian, Thomas
 
