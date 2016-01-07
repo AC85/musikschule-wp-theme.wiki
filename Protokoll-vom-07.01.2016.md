@@ -27,16 +27,21 @@ Vorstellung der Ergebnisse (Thomas)
 Vorstellung der Ergebnisse (Freddy)
  * Fotos bearbeitet (Freddy)
  * Weiterentwicklung des headers (Freddy) 
- * Erstellung des dynamischen contents  
+ * Erstellung des dynamischen contents (Freddy)
+ * Dozenten hinzugefügt (Freddy) 
 
-
+Vorstellung der Ergebnisse (Brian)
+ * Mergen aller Workingscopy auf den aktuellsten Stand (Brian)
+ * Probleme behoben von allen 
+ * Einfügen vom Kontaktforts
+ * Besprechung der nächsten Aufgaben
 
 
 Aufgaben
 --------
 | Bearbeiter | Bis Datum | Beschreibung |
 | ---------- | --------- | ------------ |
-| Fredddy & Brian | 03.12.2015 | Layouts für: 4 Ebene, Übersichsseite |
+| Alle | 14.01.2016 | siehe Ismus |
 
 
 Termine
