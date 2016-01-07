@@ -20,6 +20,15 @@ Stichpunkte
  * Erstellung des Kontaktformulars (Alex)
  * Einprogrammierung von Google Maps (Alex)
 
+Vorstellung der Ergebnisse (Thomas)
+ * Bearbeitung des Footers (Thomas)
+ * Erstellung der Seite Aktuelle Termine (Thomas)
+ 
+Vorstellung der Ergebnisse (Freddy)
+ * Fotos bearbeitet (Freddy)
+ * Weiterentwicklung des headers (Freddy) 
+ * Erstellung des dynamischen contents  
+
 
 
 
