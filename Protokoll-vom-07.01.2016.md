@@ -41,7 +41,7 @@ Aufgaben
 --------
 | Bearbeiter | Bis Datum | Beschreibung |
 | ---------- | --------- | ------------ |
-| Alle | 14.01.2016 | siehe Ismus |
+| Alle | 14.01.2016 | siehe Issus |
 
 
 Termine
