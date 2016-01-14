@@ -23,6 +23,7 @@ Stichpunkte
 
 * Weiterentwicklung der Dokumentation (Alex C.)
  * Überarbeitung der Protokolle (Alex C.)
+ * Kontaktseite überarbeitet ( Alex C.)
 
 * Intensivierung des Footers (Thomas)
 
