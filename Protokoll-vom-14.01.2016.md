@@ -27,6 +27,7 @@ Stichpunkte
  * Kontaktseite überarbeitet ( Alex C.)
 
 * Intensivierung des Footers (Thomas)
+* Überarbeitung der Seite Aktuelle Termine(Thomas)
 
 
 Aufgaben
