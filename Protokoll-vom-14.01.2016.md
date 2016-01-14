@@ -18,7 +18,13 @@ Stichpunkte
 * Vorstellung von neuen Ergebnissen (alle)
  * Verbesserungen werden in den Issues festgehalten.
 
-* Vorstand bearbeiten 
+* Bearbeitung des Bereiches Vorstand (Brian)
+ * Anlegen von Vorstandsmitglieder (Brian / Freddy) 
+
+* Weiterentwicklung der Dokumentation (Alex C.)
+ * Überarbeitung der Protokolle (Alex C.)
+
+* Intensivierung des Footers (Thomas)
 
 
 
