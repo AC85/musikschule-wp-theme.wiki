@@ -1,31 +1,31 @@
 Protokoll 2015/10/29
 ====================
-Do. 03.12.2015 09:00 - 13:00 Lernraum
+Do. 14.01.2016 09:00 - 13:00 Lernraum
 
 Teilnehmer
 ----------
 * Freddy
+* Alex
 * Brian
 * Thomas
 
 Verhindert
 ----------
-* Alex
+* 
 
 Stichpunkte
 -----------
-* Konzeptbesprechnung neues Layout
-* Darstellung neues Layout
-* Schrift aussuchen
+* Vorstellung von neuen Ergebnissen (alle)
+
 
 
 Aufgaben
 --------
 | Bearbeiter | Bis Datum | Beschreibung |
 | ---------- | --------- | ------------ |
-| Alle | 04.12.2015 | Konzepte der Schwab Trapp vorstellen |
+| Alle | 14.01.2016 | Siehe Issus |
 
 
 Termine
 -------
-* Nächstes Treffen: Fr. 04.12.2015 11:15
+* Nächstes Treffen: Fr. 15.01.2016 13:00
