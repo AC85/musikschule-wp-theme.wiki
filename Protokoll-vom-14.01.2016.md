@@ -27,7 +27,6 @@ Stichpunkte
 * Intensivierung des Footers (Thomas)
 
 
-
 Aufgaben
 --------
 | Bearbeiter | Bis Datum | Beschreibung |
