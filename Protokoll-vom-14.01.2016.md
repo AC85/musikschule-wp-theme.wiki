@@ -16,6 +16,9 @@ Verhindert
 Stichpunkte
 -----------
 * Vorstellung von neuen Ergebnissen (alle)
+ * Verbesserungen werden in den Issues festgehalten.
+
+* Vorstand bearbeiten 
 
 
 
