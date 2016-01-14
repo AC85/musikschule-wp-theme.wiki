@@ -20,6 +20,7 @@ Stichpunkte
 
 * Bearbeitung des Bereiches Vorstand (Brian)
  * Anlegen von Vorstandsmitglieder (Brian / Freddy) 
+ * Erstellung der Seite Förderer ( Brian / Freddy) 
 
 * Weiterentwicklung der Dokumentation (Alex C.)
  * Überarbeitung der Protokolle (Alex C.)
