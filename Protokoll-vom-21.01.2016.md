@@ -15,7 +15,8 @@ Verhindert
 
 Stichpunkte
 -----------
-* 
+* Verfeinerung der Webseite (alle)
+* Erstellung der Präsentation
 
 
 
